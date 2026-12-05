@@ -1200,7 +1200,7 @@ const MusicPlayer = () => {
   const fileInputRef = useRef(null);
 
   // Put your MP3 at public/audio/music.mp3, or set weddingConfig.music.audioSrc.
-  const [audioUrl, setAudioUrl] = useState('audio/music.mp3');
+  const [audioUrl, setAudioUrl] = useState('/audio/music.mp3');
   const [isPlaying, setIsPlaying] = useState(false);
   const [volume, setVolume] = useState(0.75);
   const [expanded, setExpanded] = useState(false);
