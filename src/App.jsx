@@ -1626,7 +1626,7 @@ export default function App() {
       </main>
 
       <Footer />
-      <MusicPlayer />
+     {/* <MusicPlayer /> */}
       <NextSectionButton />
     </div>
   );
