@@ -1473,7 +1473,7 @@ export default function App() {
       // Begin at the top, then continuously scroll all the way to the footer.
       window.scrollTo({ top: 0, behavior: 'auto' });
       let lastTime = 0;
-      const pixelsPerSecond = 55;
+      const pixelsPerSecond = 200;
 
       const scrollStep = (timestamp) => {
         if (!lastTime) lastTime = timestamp;
