@@ -1404,6 +1404,41 @@ const MusicPlayer = () => {
   );
 };
 
+const NextSectionButton = () => {
+  const handleNextSection = () => {
+    const nextSection = document.getElementById('vandana');
+
+    if (nextSection) {
+      nextSection.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+    }
+  };
+
+  return (
+    <button
+      onClick={handleNextSection}
+      aria-label="Scroll Down to Next Section"
+      title="Scroll Down"
+      className="fixed bottom-5 right-20 z-40
+        flex items-center gap-2
+        px-4 py-3 rounded-full
+        bg-[#193D32] hover:bg-[#652E3B]
+        text-[#E8D9BF]
+        border border-[#B89A62]
+        shadow-xl
+        transition-all duration-300 hover:scale-105"
+    >
+      <span className="text-xs font-semibold tracking-[2px] uppercase">
+        Scroll Down
+      </span>
+
+      <ChevronDown className="w-5 h-5 animate-bounce" />
+    </button>
+  );
+};
+
 // ============================================================================
 // 13. ROYAL FOOTER
 // ============================================================================
@@ -1591,6 +1626,7 @@ export default function App() {
 
       <Footer />
       <MusicPlayer />
+      <NextSectionButton />
     </div>
   );
 } 
