@@ -1618,10 +1618,11 @@ export default function App() {
       <main>
         <HeroSection revealed={invitationOpened} />
         <GaneshVandana />
-        <CountdownTimer />
         <WeddingEvents />
         <VenueSection />
+        <CountdownTimer />
         <ContactSection />
+      
       </main>
 
       <Footer />
